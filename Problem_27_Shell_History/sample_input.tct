@@ -1,0 +1,6 @@
+EXEC ls -la
+EXEC git status
+EXEC make build
+!git
+HISTORY
+EXIT

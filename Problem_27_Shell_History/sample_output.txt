@@ -1,0 +1,5 @@
+Found "git status". Executing...
+1: ls -la
+2: git status
+3: make build
+4: git status
